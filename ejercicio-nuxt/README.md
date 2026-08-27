@@ -34,7 +34,7 @@ npm run dev
 
 Luego abre `http://localhost:3000` en el navegador.
 
-## Reto extra (opcional)
+## Reto extra 
 
 Si terminas rápido, intenta:
 - Agregar un botón para eliminar un producto de la lista.
